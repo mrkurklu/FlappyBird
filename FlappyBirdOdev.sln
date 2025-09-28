@@ -1,9 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.12.35707.178 d17.12
+VisualStudioVersion = 17.12.35707.178
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlappyBirdOdev", "FlappyBirdOdev\FlappyBirdOdev.csproj", "{D30CA51A-E165-45D1-B64E-6581FC08117A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlappyBirdOdev", "FlappyBirdOdev.csproj", "{CB3A4815-11B7-046A-5290-85E87F59E7DE}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,12 +11,15 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{D30CA51A-E165-45D1-B64E-6581FC08117A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{D30CA51A-E165-45D1-B64E-6581FC08117A}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{D30CA51A-E165-45D1-B64E-6581FC08117A}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{D30CA51A-E165-45D1-B64E-6581FC08117A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CB3A4815-11B7-046A-5290-85E87F59E7DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CB3A4815-11B7-046A-5290-85E87F59E7DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CB3A4815-11B7-046A-5290-85E87F59E7DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CB3A4815-11B7-046A-5290-85E87F59E7DE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9FEEDB0E-4F6F-4B4D-B98D-508FA9953147}
 	EndGlobalSection
 EndGlobal
